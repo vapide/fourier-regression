@@ -18,8 +18,8 @@ ylist = []
 
 def multiplymatrices(A, B):
     return np.dot(A, B)
-    # Use NumPy's fast, well-tested dot product instead of the manual triple-loop.
-    # The original manual implementation is left commented below for reference.
+
+    # original code vvv
     # result = np.zeros((len(A), len(B[0])))
     # for i in range(len(A)):
     #     for j in range(len(B[0])):
